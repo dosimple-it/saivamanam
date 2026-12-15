@@ -3,145 +3,158 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saivamanam — நம்ம ஊரு நம்ம சுவை | Traditional South Indian Foods</title>
-  <meta name="description" content="Saivamanam — Fresh sweets made to order, traditional kuzhambu & rasam powders, cold-pressed oils, millets and healthy groceries from Pollachi." />
-  <link rel="stylesheet" href="css/style.css" />
+  <title>Saivamanam — நம்ம ஊரு நம்ம சுவை</title>
+  <style>
+    :root { --green:#2e7d32; --green-dark:#1b5e20; --gold:#c8a24a; --cream:#fdf8ef; --text:#2b2b2b; --muted:#666; --white:#fff; --border:#e8e0d0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Segoe UI", system-ui, -apple-system, "Noto Sans Tamil", sans-serif; color:var(--text); background:var(--white); line-height:1.6; }
+    a { color:var(--green-dark); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+    .narrow { max-width:820px; }
+    .center { text-align:center; margin-top:28px; }
+    .announce { background:var(--green-dark); color:#fff; font-size:.85rem; text-align:center; padding:8px 12px; }
+    .announce .dot { opacity:.6; margin:0 8px; }
+    .site-header { background:var(--white); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:50; }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; padding:14px 20px; }
+    .logo { font-size:1.5rem; font-weight:700; color:var(--green-dark); letter-spacing:0.5px; }
+    .nav a { margin-left:22px; color:var(--text); font-weight:500; }
+    .nav a.active, .nav a:hover { color:var(--green); text-decoration:none; }
+    .hero { background:linear-gradient(135deg,#f6efe0 0%,#e9f3e6 100%); text-align:center; padding:70px 20px; }
+    .hero h1 { font-size:clamp(1.8rem,4vw,2.8rem); color:var(--green-dark); margin-bottom:10px; }
+    .hero-sub { font-size:1.15rem; color:var(--muted); margin-bottom:8px; }
+    .hero-offer { font-size:.98rem; color:var(--gold); font-weight:600; margin-bottom:26px; }
+    .btn { display:inline-block; background:var(--green); color:#fff; padding:12px 26px; border-radius:30px; font-weight:600; font-size:.95rem; border:2px solid var(--green); cursor:pointer; transition:.2s; }
+    .btn:hover { background:var(--green-dark); border-color:var(--green-dark); text-decoration:none; }
+    .btn-outline { background:transparent; color:var(--green-dark); }
+    .btn-outline:hover { background:var(--green-dark); color:#fff; }
+    .section { padding:60px 0; }
+    .section-alt { background:var(--cream); }
+    .section-title { font-size:clamp(1.5rem,3vw,2rem); color:var(--green-dark); text-align:center; margin-bottom:12px; }
+    .section-lead { text-align:center; color:var(--muted); max-width:700px; margin:0 auto 36px; }
+    .product-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:22px; }
+    .product-card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:18px; display:flex; flex-direction:column; transition:.2s; }
+    .product-card:hover { box-shadow:0 8px 24px rgba(0,0,0,.08); transform:translateY(-3px); }
+    .product-thumb { height:140px; border-radius:8px; background:linear-gradient(135deg,#f6efe0,#e9f3e6); display:flex; align-items:center; justify-content:center; font-size:2.6rem; margin-bottom:12px; }
+    .product-name { font-size:.98rem; font-weight:600; margin-bottom:6px; min-height:44px; }
+    .product-price { color:var(--green-dark); font-weight:700; margin-bottom:10px; }
+    .product-tag { font-size:.72rem; text-transform:uppercase; letter-spacing:.5px; color:var(--gold); font-weight:600; margin-bottom:4px; }
+    .feature-grid, .store-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; }
+    .feature-card, .store-card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:22px; text-align:center; }
+    .feature-icon { font-size:2rem; margin-bottom:10px; }
+    .feature-card h3, .store-card h3 { font-size:1.05rem; color:var(--green-dark); margin-bottom:8px; }
+    .feature-card p, .store-card p { color:var(--muted); font-size:.93rem; }
+    .site-footer { background:var(--green-dark); color:#e8f0e8; padding:44px 0 0; margin-top:40px; }
+    .footer-inner { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; padding-bottom:30px; }
+    .site-footer h4 { color:#fff; margin-bottom:10px; }
+    .site-footer p, .site-footer a { color:#cfe0cf; font-size:.92rem; }
+    .copyright { border-top:1px solid rgba(255,255,255,.15); text-align:center; padding:16px; font-size:.85rem; color:#b9d0b9; }
+    @media (max-width:640px) { .header-inner { flex-direction:column; gap:8px; } .nav a { margin:0 10px; } .hero { padding:48px 16px; } }
+  </style>
 </head>
 <body>
 
-  <!-- Top announcement bar -->
-  <div class="announce">
-    <span>நம்ம ஊரு நம்ம சுவை</span>
-    <span class="dot">•</span>
-    <span>Free Shipping on Order above ₹2000</span>
-    <span class="dot">•</span>
-    <span>10% off on orders above ₹1000</span>
+<div class="announce">
+  <span>நம்ம ஊரு நம்ம சுவை</span>
+  <span class="dot">•</span>
+  <span>Free Shipping on Order above ₹2000</span>
+  <span class="dot">•</span>
+  <span>10% off on orders above ₹1000</span>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">Saivamanam</a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
+</header>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Saivamanam</a>
-      <nav class="nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="products.html">Products</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+<section class="hero">
+  <div class="container">
+    <h1>நம்ம ஊரு நம்ம சுவை</h1>
+    <p class="hero-sub">Fresh Sweets Made to Order</p>
+    <p class="hero-offer">Free delivery above ₹2000 &nbsp;|&nbsp; 10% off on orders above ₹1000</p>
+    <a href="products.html" class="btn">Shop Products</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="product-grid" id="featured-grid"></div>
+    <div class="center"><a href="products.html" class="btn btn-outline">View All Products →</a></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Why Choose Saivamanam?</h2>
+    <p class="section-lead">We are committed to delivering authentic traditional food products with purity, freshness, and trust.</p>
+    <div class="feature-grid">
+      <div class="feature-card"><div class="feature-icon">🌿</div><h3>Made Fresh Daily</h3><p>Prepared every day to ensure maximum freshness and authentic taste.</p></div>
+      <div class="feature-card"><div class="feature-icon">🛡️</div><h3>Preservative Free</h3><p>No harmful chemicals or artificial additives — only pure ingredients.</p></div>
+      <div class="feature-card"><div class="feature-icon">🧑‍🍳</div><h3>Handcrafted Recipes</h3><p>Traditional methods passed down through generations.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔒</div><h3>Secure Checkout</h3><p>Safe and encrypted payment gateway for worry-free shopping.</p></div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <h1>நம்ம ஊரு நம்ம சுவை</h1>
-      <p class="hero-sub">Fresh Sweets Made to Order</p>
-      <p class="hero-offer">Free delivery above ₹2000 &nbsp;|&nbsp; 10% off on orders above ₹1000</p>
-      <a href="products.html" class="btn">Shop Products</a>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Visit Our Pollachi Store</h2>
+    <p class="section-lead">Saivamanam is proudly located in Pollachi, offering authentic traditional wood pressed oils, sweets, savouries and healthy groceries crafted using time-tested methods and premium ingredients.</p>
+    <div class="store-grid">
+      <div class="store-card"><div class="feature-icon">📍</div><h3>Store Address</h3><p>SF No. 140/4A, Varathanur, Moottampalayam, Negamam - 642120, Tamil Nadu</p></div>
+      <div class="store-card"><div class="feature-icon">🕒</div><h3>Opening Hours</h3><p>Open All Days | 09:00 AM – 08:00 PM</p></div>
+      <div class="store-card"><div class="feature-icon">📞</div><h3>Contact Number</h3><p><a href="tel:+918300031869">+91 83000 31869</a></p></div>
+      <div class="store-card"><div class="feature-icon">🚗</div><h3>Parking Facility</h3><p>Easy Parking Available</p></div>
     </div>
-  </section>
-
-  <!-- Featured products -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Featured Products</h2>
-      <div class="product-grid" id="featured-grid"></div>
-      <div class="center">
-        <a href="products.html" class="btn btn-outline">View All Products →</a>
-      </div>
+    <div class="center">
+      <a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SF+No.+140%2F4A%2C+Varathanur%2C+Moottampalayam%2C+Negamam+642120">🌿 Get Directions →</a>
     </div>
-  </section>
+    <p style="text-align:center;margin-top:30px;color:#666;font-size:.95rem;"><strong>Products Available:</strong> Wood Pressed Oils, Traditional Sweets, Savouries, Native Rice, Millets, Spices &amp; Healthy Groceries</p>
+  </div>
+</section>
 
-  <!-- Why choose -->
-  <section class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Why Choose Saivamanam?</h2>
-      <p class="section-lead">We are committed to delivering authentic traditional food products with purity, freshness, and trust.</p>
-      <div class="feature-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🌿</div>
-          <h3>Made Fresh Daily</h3>
-          <p>Prepared every day to ensure maximum freshness and authentic taste.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🛡️</div>
-          <h3>Preservative Free</h3>
-          <p>No harmful chemicals or artificial additives — only pure ingredients.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🧑‍🍳</div>
-          <h3>Handcrafted Recipes</h3>
-          <p>Traditional methods passed down through generations.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔒</div>
-          <h3>Secure Checkout</h3>
-          <p>Safe and encrypted payment gateway for worry-free shopping.</p>
-        </div>
-      </div>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><h4>Saivamanam</h4><p>நம்ம ஊரு நம்ம சுவை</p></div>
+    <div><h4>Quick Links</h4>
+      <a href="index.html">Home</a><br />
+      <a href="products.html">Products</a><br />
+      <a href="about.html">About</a><br />
+      <a href="contact.html">Contact</a>
     </div>
-  </section>
+    <div><h4>Contact</h4><p>+91 83000 31869</p><p>Negamam, Pollachi, Tamil Nadu</p></div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Saivamanam. All rights reserved.</div>
+</footer>
 
-  <!-- Store info -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Visit Our Pollachi Store</h2>
-      <p class="section-lead">Saivamanam is proudly located in Pollachi, offering authentic traditional wood pressed oils, sweets, savouries and healthy groceries crafted using time-tested methods and premium ingredients.</p>
-      <div class="store-grid">
-        <div class="store-card">
-          <div class="feature-icon">📍</div>
-          <h3>Store Address</h3>
-          <p>SF No. 140/4A, Varathanur, Moottampalayam, Negamam - 642120, Tamil Nadu</p>
-        </div>
-        <div class="store-card">
-          <div class="feature-icon">🕒</div>
-          <h3>Opening Hours</h3>
-          <p>Open All Days | 09:00 AM – 08:00 PM</p>
-        </div>
-        <div class="store-card">
-          <div class="feature-icon">📞</div>
-          <h3>Contact Number</h3>
-          <p><a href="tel:+918300031869">+91 83000 31869</a></p>
-        </div>
-        <div class="store-card">
-          <div class="feature-icon">🚗</div>
-          <h3>Parking Facility</h3>
-          <p>Easy Parking Available</p>
-        </div>
-      </div>
-      <div class="center">
-        <a class="btn btn-outline" target="_blank" rel="noopener"
-           href="https://www.google.com/maps/search/?api=1&query=SF+No.+140%2F4A%2C+Varathanur%2C+Moottampalayam%2C+Negamam+642120">
-          🌿 Get Directions →
-        </a>
-      </div>
-      <p class="products-available"><strong>Products Available:</strong> Wood Pressed Oils, Traditional Sweets, Savouries, Native Rice, Millets, Spices &amp; Healthy Groceries</p>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <h4>Saivamanam</h4>
-        <p>நம்ம ஊரு நம்ம சுவை</p>
-      </div>
-      <div>
-        <h4>Quick Links</h4>
-        <a href="index.html">Home</a><br />
-        <a href="products.html">Products</a><br />
-        <a href="about.html">About</a><br />
-        <a href="contact.html">Contact</a>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <p>+91 83000 31869</p>
-        <p>Negamam, Pollachi, Tamil Nadu</p>
-      </div>
-    </div>
-    <div class="copyright">© <span id="year"></span> Saivamanam. All rights reserved.</div>
-  </footer>
-
-  <script src="js/main.js"></script>
+<script>
+const PRODUCTS = [
+  { name: "Healthy 32 Ingredients Health Mix | Sprouted Millets, Grains & Protein Blend", price: 369, cat: "health", icon: "🥣" },
+  { name: "Traditional Kuzhambu Powder for Authentic South Indian Taste", price: 249, cat: "masala", icon: "🌶️" },
+  { name: "Saivamanam Rasam Powder – The Soul of Traditional South Indian Rasam", price: 309, cat: "masala", icon: "🍲" },
+  { name: "Black Wheat Chapatti Flour - Anti oxidant rich", price: 99, cat: "health", icon: "🌾" },
+  { name: "Sunlight-Enriched & Naturally Sedimented Cold-Pressed Coconut Oil", price: 179, cat: "oil", icon: "🥥" },
+  { name: "Raw Turmeric Powder (Pasu Manjal Thool) – From Our Soil to Your Kitchen", price: 189, cat: "masala", icon: "🟡" },
+  { name: "Ragi Thattai – The Crispy Millet Snack Rooted in Tradition and Health", price: 239, cat: "snack", icon: "🍘" },
+  { name: "Palm Jaggery Coconut Burfi – Tradition You Can Taste", price: 249, cat: "sweet", icon: "🍬" },
+  { name: "Kadalai Urundai – The Traditional Energy Sweet from South India", price: 239, cat: "sweet", icon: "🥜" },
+  { name: "Ellu Urundai – Heritage Sweet Every Mom Can Trust", price: 229, cat: "sweet", icon: "⚫" },
+  { name: "Saivamanam Ragi Mixture – Healthy South Indian Snack", price: 219, cat: "snack", icon: "🥨" },
+  { name: "Stone-Pressed Castor Oil – Pure, Slow-Heated & Handcrafted for Wellness", price: 209, cat: "oil", icon: "🫗" }
+];
+const CAT_LABELS = { health:"Health Mix", masala:"Masala & Powders", oil:"Cold-Pressed Oils", sweet:"Traditional Sweets", snack:"Snacks" };
+const card = p => `<article class="product-card"><div class="product-thumb">${p.icon}</div><div class="product-tag">${CAT_LABELS[p.cat]||""}</div><h3 class="product-name">${p.name}</h3><div class="product-price">₹${p.price}.00</div></article>`;
+const fg = document.getElementById("featured-grid");
+if (fg) fg.innerHTML = PRODUCTS.slice(0,8).map(card).join("");
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
