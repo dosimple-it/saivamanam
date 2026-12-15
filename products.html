@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Saivamanam</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="announce">
+    <span>Free Shipping on Order above ₹2000</span>
+    <span class="dot">•</span>
+    <span>10% off on orders above ₹1000</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Saivamanam</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Our Products</h1>
+      <p class="section-lead">Traditional sweets, savouries, health mixes, cold-pressed oils and native groceries — all handcrafted in Pollachi.</p>
+
+      <!-- Category filters -->
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-cat="all">All</button>
+        <button class="filter-btn" data-cat="health">Health Mix</button>
+        <button class="filter-btn" data-cat="masala">Masala &amp; Powders</button>
+        <button class="filter-btn" data-cat="oil">Oils</button>
+        <button class="filter-btn" data-cat="sweet">Sweets</button>
+        <button class="filter-btn" data-cat="snack">Snacks</button>
+      </div>
+
+      <div class="product-grid" id="all-products"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><h4>Saivamanam</h4><p>நம்ம ஊரு நம்ம சுவை</p></div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a><br />
+        <a href="products.html">Products</a><br />
+        <a href="about.html">About</a><br />
+        <a href="contact.html">Contact</a>
+      </div>
+      <div><h4>Contact</h4><p>+91 83000 31869</p><p>Negamam, Pollachi, Tamil Nadu</p></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Saivamanam. All rights reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
